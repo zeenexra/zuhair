@@ -5,9 +5,11 @@ Based on: https://mediumblue-guanaco-490222.hostingersite.com/ (copied 16 Decemb
 Design: identical to the original (dark, gold, Playfair Display + Inter).
 
 WHAT'S CHANGED FROM THE ORIGINAL
-- Name: Zuhair everywhere (hero "I'M ZUHAIR", logo "ZUHAIR", no LLC), founder of
+- Name: Zuhair everywhere (hero "I'M ZUHAIR", logo "ZUHAIR" with "MZ" monogram, no LLC); browser title "Muhammad Zuhair | Web Developer and Graphic Designer in Lahore", founder of
   A2Z IT Center and Nexra. Phone 0340 5336301, email a2zitcenter@gmail.com.
 - Location: Lahore, Pakistan (city only, no office address); the contact map shows Lahore.
+- Stats: 15+ websites delivered and 8+ years experience (since 2018). Client reviews section removed until real reviews are available.
+- Projects: Sheher Saaz and Hub of Networks added first on the homepage and Portfolio page.
 - Photos: all of Kashi's photos are replaced with Zuhair's. The hero cut-out stands in the
   same spot and size as Kashi's, and the hidden layer revealed by the cursor shows Zuhair too.
   The two "hello" videos use Zuhair's new video (loops forward and back).
