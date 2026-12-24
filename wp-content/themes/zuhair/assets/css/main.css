@@ -917,3 +917,9 @@ body::after { content: ""; position: fixed; inset: -50%; z-index: 9990; pointer-
 
 /* two stats: spread across the full row */
 .ik-stats:has(> li:nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+/* MZ monogram inside name badges (replaces the sparkle icon) */
+.ik-badge__ic--mz { font-family: var(--k-serif); font-weight: 800; font-size: 13px; letter-spacing: .02em; color: var(--k-gold-l, #e8b54d); line-height: 1; }
+
+/* frames that hold a 16:9 video keep the whole picture */
+.ik-frame:has(> video) { aspect-ratio: 16 / 9; }
